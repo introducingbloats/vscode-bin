@@ -7,8 +7,8 @@
   },
   "insider": {
     "version": "1.149.0-insider",
-    "commit": "d7885d3da4a36d9ce6e51a1ee2d4710883450396",
-    "hash-linux-x64": "sha256-LRcJ1WAivap92zUri91Kmz1fd8ZornoVFqfwNU4+PCU=",
-    "hash-linux-arm64": "sha256-nPN2u44egw3p8eQNLj437MC21hjwhSNWBHmE0Ujr0m4="
+    "commit": "ece165ef0878f6e663a4dd0f1ef99fd318f64443",
+    "hash-linux-x64": "sha256-5zReI2wHAmCLnfBwNgO19MB49AHnye/cR8fCWb68nhs=",
+    "hash-linux-arm64": "sha256-qmrILy9Z3BCgHdoAjkNTmnFzQgQ5BajhUPZnBwVpZG8="
   }
 }
