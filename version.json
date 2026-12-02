@@ -6,9 +6,9 @@
     "hash-linux-arm64": "sha256-+z3dvk6uNWHFDIrBO16ZuFgVuKPlPHIS0cjBFtDk6X4="
   },
   "insider": {
-    "version": "1.149.0-insider",
-    "commit": "b834d498355a43174b6926582833f26044f5a443",
-    "hash-linux-x64": "sha256-3cak1I5VkButpH9r2DO0K9ijGOJr6Q3QXMoe6I9ak+Y=",
-    "hash-linux-arm64": "sha256-V4q7c3lyctfbOMcGMGt2/p9LtMd49imEdxjkJ4qNGT4="
+    "version": "1.150.0-insider",
+    "commit": "3fc6c732c2169dcd4467366be08123c0a7ed419b",
+    "hash-linux-x64": "sha256-uwp/29r9soeqV03Y2Rxv1aIUUDrVdYErki1B/QdoqGg=",
+    "hash-linux-arm64": "sha256-S2rTa/kcp5V4oj6ZUuuuVAceVBWRLDMlmN4G83c344A="
   }
 }
