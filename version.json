@@ -1,14 +1,14 @@
 {
   "stable": {
-    "version": "1.149.1",
-    "commit": "b26542a094470aaf60ce086474e7ff20588b3d0f",
-    "hash-linux-x64": "sha256-sRFaerqplXCV1d9eg1yr01hTymC38UKwZ7MyoMnCICg=",
-    "hash-linux-arm64": "sha256-2nMyKFcukDEDGlJqKlSKC8Ea0iZ9Qmj04nYhc6UgTDQ="
+    "version": "1.150.0",
+    "commit": "c1c08d4bc39acf595a956a93846b9cd257d466af",
+    "hash-linux-x64": "sha256-7smy/vfyAuqWTCn0rSegkl9ZgOS5kyIHplVc2HVmEQU=",
+    "hash-linux-arm64": "sha256-Wro8LRO+NwDwtp4zRo1jub6OzNHiO1t9TcsxYjibGFg="
   },
   "insider": {
-    "version": "1.150.0-insider",
-    "commit": "455c7d918d75bf2f9671ebbe9ca413a47e120d04",
-    "hash-linux-x64": "sha256-brLh5rLgUE0+QBBywMqNiu7QHsQPzMFhOs5tQlOSUCw=",
-    "hash-linux-arm64": "sha256-JG87gZiVVe7I3/A44X2FI/HJCA4aaoc0zpbKOmr7WCs="
+    "version": "1.151.0-insider",
+    "commit": "99e24a41a4091b3b7526dfea3b3fdca96596a074",
+    "hash-linux-x64": "sha256-ZhwGcGLFQy2hxtQbhaCQoAqQWIaB/5igGnU11AUnO9U=",
+    "hash-linux-arm64": "sha256-b3KCuEVC+PZHx3pluZrYa9xKDMZwOMQvdfT0S9gnJD8="
   }
 }
